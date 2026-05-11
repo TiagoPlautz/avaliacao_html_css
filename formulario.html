@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Cadastro</title>
+</head>
+<body>
+
+    <h1>Cadastro</h1>
+
+    <form id="formulario">
+
+        <label>Nome Completo:</label>
+        <br>
+        <input type="text" id="nome" required>
+        <br><br>
+
+        <label>CPF:</label>
+        <br>
+        <input type="text" id="cpf" required>
+        <br><br>
+
+        <label>Data de Nascimento:</label>
+        <br>
+        <input type="date" id="dataNascimento">
+        <br><br>
+
+        <label>Endereço:</label>
+        <br>
+        <input type="text" id="endereco">
+        <br><br>
+
+        <label>Sexo:</label>
+        <br>
+
+        <input type="radio" name="sexo" value="Masculino">
+        Masculino
+
+        <input type="radio" name="sexo" value="Feminino">
+        Feminino
+
+        <input type="radio" name="sexo" value="Não informar">
+        Não informar
+
+        <br><br>
+
+        <label>Escolaridade:</label>
+        <br>
+
+        <select id="escolaridade">
+
+            <option>Ensino Fundamental</option>
+            <option>Ensino Médio</option>
+            <option>Ensino Técnico</option>
+            <option>Ensino Superior</option>
+            <option>Pós-graduação</option>
+
+        </select>
+
+        <br><br>
+
+        <button type="submit">
+            Validar Informações
+        </button>
+
+        <br><br>
+
+        <textarea id="resultado" rows="10" cols="50"></textarea>
+
+    </form>
+
+    <script src="scripts.js"></script>
+
+</body>
+</html>
